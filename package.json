@@ -4,7 +4,7 @@
   "description": "This is the gateway for the PositionPal project.",
   "main": "index.js",
   "engines": {
-    "node": "26.13"
+    "node": "26.14"
   },
   "scripts": {
     "start": "node src/server.js",
