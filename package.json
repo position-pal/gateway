@@ -54,7 +54,7 @@
     "poll-until-promise": "4.2.0",
     "prettier": "3.10.3",
     "puppeteer": "26.1.0",
-    "semantic-release-preconfigured-conventional-commits": "1.1.163",
+    "semantic-release-preconfigured-conventional-commits": "1.1.167",
     "supertest": "7.3.2"
   },
   "overrides": {
